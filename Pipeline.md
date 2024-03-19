@@ -20,6 +20,6 @@ _*Indy en Yair wisselen om de week van Scrum Master rol_
 | Unity  | Onze engine of choice omdat iedereen er eerder mee heeft gewerkt en wij weten dat onze visie mogelijk is in deze engine  |
 | ProCreate  | Werkt met Adobe Programma's en kan gebruikt worden voor IPad   |
 | Illustrator | Met Illustrator kan je gemakkelijk vector art scalen  |
-| Photoshop | Omdat één van de artists meer bekend is met dit programma |
+| Photoshop | één van de artists meer bekend is met dit programma |
 | Teams  | Opslag van art files en bepaalde documentatie  |
 | WhatsApp  | Communicatie middel waar iedereen erg bekend mee is, wij hebben allemaal altijd onze telefoon bij ons dus we kunnen altijd contact nemen met elkaar  |
