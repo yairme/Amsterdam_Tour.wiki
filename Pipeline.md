@@ -49,3 +49,21 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 | Photoshop | 1 van de artists meer bekend is met dit programma |
 | Trello  | Voor het bijhouden van onze sprints en workflow  |
 | Teams  | Voor opslag van art files en bepaalde documentatie  |
+
+## Naming Convention
+### Artist Naming Convention
+| Naam  | Prefix | Suffix |
+| ------------- | ------------- | ------------ |
+| UI            | UI_           |      X       |
+| Achtergrond   | BG_           |      X       |
+| Location Pictures   | LP_           |      X       |
+
+### Developer Naming Convention
+| Naam  | Prefix | Suffix |
+| ------------- | ------------- | ------------ |
+| Prefab            | Pre_           |      X       |
+| Scripts            | S_           |      X       |
+| Scriptable Objects            | SO_           |      X       |
+| Scriptable Scripts            | SS_           |      X       |
+| Shadergraph            | SG_           |      X       |
+| VFX Graph            | VFX_           |      X       |
