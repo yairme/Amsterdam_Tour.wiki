@@ -15,6 +15,16 @@ _*Indy en Yair wisselen om de week van Scrum Master rol_
 
 
 
+
+
+
+
+
+
+
+
+
+
 ## Tools
 | Tools  | Waarom wij ze gebruiken |
 | ------------- | ------------- |
