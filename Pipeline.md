@@ -9,3 +9,8 @@ Leandra    | Lead Artist
 Stefan     | Lead Developer
 Solane     | Artist
 Yair       | Developer, Scrum Master
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| George  | Technical Artist, Notulist, Developer  |
+| Content Cell  | Content Cell  |
