@@ -61,7 +61,7 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 ### Developer Naming Convention
 | Naam  | Prefix | Suffix |
 | ------------- | ------------- | ------------ |
-| Prefab            | Pre_           |      X       |
+| Prefab            | PRE_           |      X       |
 | Scripts            | S_           |      X       |
 | Scriptable Objects            | SO_           |      X       |
 | Scriptable Scripts            | SS_           |      X       |
