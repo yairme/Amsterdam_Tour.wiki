@@ -25,7 +25,7 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 - Presentaties
 - Notities
 
-**Daarnaast gebruiken wij ook GitHub natuurlijk. Dit bevat:**
+**Daarnaast gebruiken wij ook GitHub. Dit bevat:**
 - De game
 - De Readme
 - De rest van de documentatie
