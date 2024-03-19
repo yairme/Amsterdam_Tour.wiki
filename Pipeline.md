@@ -16,7 +16,7 @@ _*Indy en Yair wisselen om de week van Scrum Master rol_
 ## Werk methode
 Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee en we gebruiken Trello om dit te handhaven. 
 
-# File opslag
+## File opslag
 **Wij slaan onze files grotendeels op in Teams voor gemak. Files die hieronder vallen zijn:**
 - Sprint Reviews
 - Sprint Retrospectives
