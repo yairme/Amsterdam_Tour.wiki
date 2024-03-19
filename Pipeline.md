@@ -14,7 +14,7 @@ Dit is de start van onze project pipeline, hier kan je alles vinden qua informat
 _*Indy en Yair wisselen om de week van Scrum Master rol_
 
 ## Werkmethode
-Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee en we gebruiken Trello om dit te handhaven.
+Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee en we gebruiken Trello om dit te handhaven. 
 
 ## Tools
 | Tools  | Waarom wij ze gebruiken |
