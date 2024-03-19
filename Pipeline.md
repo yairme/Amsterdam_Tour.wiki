@@ -33,7 +33,7 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 ## Communicatie methodes
 **WhatsApp:** WhatsApp gebruiken wij om kleine informatie over te krijgen aan elkaar zoals WIP, afwezigheid/te laat komen, tijdstippen en locaties voor het geval dat wij ergens anders bij elkaar komen.
 
-**Discord:** Soms zullen wij gebruik maken van teams om calls te maken voor als iemand thuis werkt tegenover de rest.
+**Discord:** Soms zullen wij gebruik maken van Discord om calls te maken voor als iemand thuis werkt tegenover de rest.
 
 ## Taal gebruik
 **Engels:** Commits en file namen
