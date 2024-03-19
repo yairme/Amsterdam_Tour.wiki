@@ -11,5 +11,5 @@ Dit is de start van onze project pipeline, hier kan je alles vinden qua informat
 | Solane     | Game Artist |
 | Yair       | Developer / Scrum Master |
 
-*Indy en Yair wisselen om de week van Scrum Master rol
+_*Indy en Yair wisselen om de week van Scrum Master rol_
 
