@@ -6,7 +6,7 @@ Hier komt een beschrijving van ons Technische Ontwerp
 
 # 3. Multiple choice screen/UI.
 
-# Data storage
+# 4. Data storage
 	- User data.
 	- For questions.
 	- For score.
