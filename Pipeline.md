@@ -18,17 +18,34 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 
 ## File opslag
 **Wij slaan onze files grotendeels op in Teams voor gemak. Files die hieronder vallen zijn:**
-- Sprint Reviews
-- Sprint Retrospectives
-- Stand Ups en Downs
+- Sprint reviews
+- Sprint retrospectives
+- Notulen daily SCRUM (Stand ups en downs)
 - Art
 - Presentaties
 - Notities
+- Usertest videos
+- Notulen sprintplanning
+- Notulen sprint refinement
+- Notulen sprint review
+- Notulen sprint retrospective
+
 
 **Daarnaast gebruiken wij ook GitHub. Dit bevat:**
-- De game
-- De Readme
-- De rest van de documentatie
+- Product
+- Readme
+- Pipeline afspraken
+- Codebase
+- Code conventie
+- Versiebeheer conventie
+- Benaming conventie
+- Functioneel ontwerp
+- Technisch ontwerp
+
+**Als laatste maken wij gebruik van Trello. Dit bevat:**
+- Product backlog
+- Userstories en Todo's
+- Sprint backlog
 
 ## Communicatie methodes
 **WhatsApp:** WhatsApp gebruiken wij om kleine informatie over te krijgen aan elkaar zoals WIP, afwezigheid/te laat komen, tijdstippen en locaties voor het geval dat wij ergens anders bij elkaar komen.
