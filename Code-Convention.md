@@ -30,7 +30,7 @@ private void FunctionReturn() { print("Hello World"); }
 ## Variabelen
 Alle variabelen zijn private, als het aangepast moet worden buiten het script word [SerializeField] gebruikt. 
 
-hoe we onze variabelen scrijven: Private variable PasCal, local variable met _PasCal, public/actions camelCase.
+Hoe we onze variabelen schrijven: Private variable PasCal, local variable met _PasCal, public/actions camelCase.
 
 Rangorde variabellen: serialize, protected, private, public, objects, Int, long, float, string, bool.
 
