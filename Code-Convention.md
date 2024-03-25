@@ -28,8 +28,9 @@ private void FunctionReturn() { print("Hello World"); }
 ```
 
 ## Variabelen
-Alle variabelen zijn private als het aangepast moet worden buiten het script [SerializeField]. Moet er een ander script bij getters/setters.
-Private variable pascal, local variable met _pascal, public/actions camelCase.
+Alle variabelen zijn private, als het aangepast moet worden buiten het script word [SerializeField] gebruikt. 
+
+hoe we onze variabelen scrijven: Private variable PasCal, local variable met _PasCal, public/actions camelCase.
 
 Rangorde variabellen: serialize, protected, private, public, objects, Int, long, float, string, bool.
 
@@ -47,7 +48,6 @@ Functinon(Int);
 private void Function(int _Int)
 {
    var _temptInt;
-
    _temptInt = _Int;
 {
 
