@@ -54,6 +54,37 @@ private void Function(int _Int)
 ```
 ## Namen & Summary
 Namen moeten zichzelf uitleggen anders een summary om het uit te leggen.
+
+Simple naam:
+```ruby
+public void CameraZoom()
+{
+   if (zoom == true) { cameraZoom++; }
+   else { cameraZoom = 0; }
+}
+```
+
+Ingewikkelde naam:
+```ruby
+/// <summary>
+/// Deze functie voegt twee ints toe aan een vector3.
+/// _x is de x-vector van de vector3.
+/// _y is de y-vector van de vector3.
+/// _z is de z-vector van de vector3.
+/// _vector is de vector3 waarvan u de x of y optelt.
+/// Door ze een waarde binnen de functie te geven, worden ze optioneel, zodat je niets hoeft in te vullen, zoals de y niet hoeft te worden ingevuld als je alleen de x wilt, hetzelfde geldt voor de z.
+/// </summary>
+public vector3 ZoomModifier(vector3 _vector, int _x = 0, int _y = 0 , int _z = 0) 
+{
+  _vector.y += _y;
+  _vector.x += _x;
+  _vector.z += _z;
+
+  return _vector;
+{
+
+```
+
 ## Afkortingen
 Er word gebruik gemaakt van algemene afkortingen die onderling bekend zijn.
 ## Waarden
