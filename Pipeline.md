@@ -38,7 +38,7 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 - Codebase
 - Code conventie
 - Versiebeheer conventie
-- Benaming conventie
+- Naming conventie
 - Functioneel ontwerp
 - Technisch ontwerp
 
