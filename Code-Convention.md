@@ -1,32 +1,4 @@
 # CODE CONVENTIE.
-## Haken
-Functions haken {} worden onder de destbetreffende code geopent/soten. Tenzij het getters, setters of 1 lijn code is. Dan komen de haken {} achter de functie.
-
-Functions: 
-```ruby
-public void Example()
-{
-     if (example = true) { print("True"); }
-     else
-     {
-        print("False");
-        example == true;
-     }
-}
-```
-
-Getter Setter: 
-```ruby
-private string _example;
-
-public string Example { get => _example; set => _example = value; }
-```
-
-Single line Functions:
-```ruby
-private void FunctionReturn() { print("Hello World"); }
-```
-
 ## Variabelen
 Alle variabelen zijn private, als het aangepast moet worden buiten het script word [SerializeField] gebruikt. 
 
@@ -52,6 +24,16 @@ private void Function(int _Int)
 {
 
 ```
+
+## Waarden
+Variable krijgen geen waardes in de code zelf.
+
+```ruby
+[SerializeField] private int _int;
+[SerializeField] private int _int = 1; // Dit kan maar met een rede.
+[SerializeField] private int _int = 69; // Niet dit.
+```
+
 ## Namen & Summary
 Namen moeten zichzelf uitleggen anders een summary om het uit te leggen.
 
@@ -84,10 +66,43 @@ public vector3 ZoomModifier(vector3 _vector, int _x = 0, int _y = 0 , int _z = 0
 {
 
 ```
+## Comments
+Comments voor onduidelijke code.
+
+```ruby
+for ( var i = 0; i < 10; i++; )
+{
+    score -= 10; // Je verliest elke seconde gedurende 10 seconden 10 punten.
+} 
+```
+
+## Haken
+Functions haken {} worden onder de destbetreffende code geopent/soten. Tenzij het getters, setters of 1 lijn code is. Dan komen de haken {} achter de functie.
+
+Functions: 
+```ruby
+public void Example()
+{
+     if (example = true) { print("True"); }
+     else
+     {
+        print("False");
+        example == true;
+     }
+}
+```
+
+Getter Setter: 
+```ruby
+private string _example;
+
+public string Example { get => _example; set => _example = value; }
+```
+
+Single line Functions:
+```ruby
+private void FunctionReturn() { print("Hello World"); }
+```
 
 ## Afkortingen
 Er word gebruik gemaakt van algemene afkortingen die onderling bekend zijn.
-## Waarden
-Variable krijgen geen waardes in de code zelf.
-## Comments
-Comments voor onduidelijke code.
