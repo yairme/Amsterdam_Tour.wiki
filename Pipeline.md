@@ -17,7 +17,7 @@ _*Indy en Yair wisselen om de week van Scrum Master rol_
 Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee en we gebruiken Trello om dit te handhaven. 
 
 ## File opslag
-**Wij slaan onze files grotendeels op in Teams voor gemak. Files die hieronder vallen zijn:**
+**Teams:**
 - Sprint reviews
 - Sprint retrospectives
 - Notulen daily SCRUM (Stand ups en downs)
@@ -31,7 +31,7 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 - Notulen sprint retrospective
 
 
-**Daarnaast gebruiken wij ook GitHub. Dit bevat:**
+**GitHub:**
 - Product
 - Readme
 - Pipeline afspraken
@@ -42,7 +42,7 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 - Functioneel ontwerp
 - Technisch ontwerp
 
-**Als laatste maken wij gebruik van Trello. Dit bevat:**
+**Trello:**
 - Product backlog
 - Userstories en Todo's
 - Sprint backlog
