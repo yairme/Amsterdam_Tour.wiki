@@ -1,4 +1,3 @@
-# CODE CONVENTIE.
 ## Variabelen
 Alle variabelen zijn private, als het aangepast moet worden buiten het script word [SerializeField] gebruikt. 
 
