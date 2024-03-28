@@ -11,6 +11,6 @@ Hier komt een beschrijving van ons Technische Ontwerp
 	- For questions.
 	- For score.
 	- Scenes/ui.
-Stefan die moest dit opschrijven maar hij wil er niet aan werken omdat hij geloofd dat alleen "nieuwe en verfrissende" dingen moeten opgeschreven worden in het Technisch Ontwerp.
+Stefan die moest dit opschrijven maar hij wil het niet opschrijven omdat hij geloofd dat alleen "nieuwe en verfrissende" dingen moeten opgeschreven worden in het Technisch Ontwerp.
 
 # 5. Navigatie/GPS
