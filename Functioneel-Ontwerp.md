@@ -15,7 +15,7 @@ _(Wat maakt deze begraafplaats uniek? A: Grootste begraafplaats van Nederland B:
 
 Voor het correct beantwoorden van deze vragen krijg je punten die toegevoegd worden aan je score.
 
-## Punten en Score
+## Punten & Score
 De speler kan de behaalde punten bovenaan in het scherm zien. Je krijgt punten voor het correct beantwoorden van de vragen bij de locaties.
 - Multiple choice _(Voor multiple choice vragen krijg je 200 punten als je het juiste antwoord hebt en 0 als je het fout hebt)_
 - Gok vragen _(Voor gok vragen krijg je een slider, hoe dichter je bij het juiste antwoord zit hoe meer punten je krijgt. Je krijgt een maximaal van 600)_
