@@ -8,7 +8,7 @@ Voor de navigatie van de speler krijgt hij/zij een kompas om te helpen met navig
 
 ## De locaties
 Als de speler een belangrijke locatie bereikt kunnen ze erop tikken en verschijnt er een vraag. Deze vraag is gebaseerd op de locatie zelf. Deze vragen variëren tussen:
-- Multiple choice (Wat maakt deze begraafplaats uniek? A: Grootste begraafplaats van Nederland B: Grootste Joden begraafplaats van Nederland C: Grootste Christelijke begraafplaats van Nederland
+- Multiple choice _(Wat maakt deze begraafplaats uniek? A: Grootste begraafplaats van Nederland B: Grootste Joden begraafplaats van Nederland C: Grootste Christelijke begraafplaats van Nederland)_
 - Gok vragen (Hoeveel Joden zijn begraven op deze begraafplaats?)
 - Zoek vragen (Zoek de ratten op het Sumatra plantsoen)
 
