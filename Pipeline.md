@@ -1,6 +1,3 @@
-# Project Pipeline
-Dit is de start van onze project pipeline, hier kan je alles vinden qua informatie over hoe ons project in elkaar zit en wij aan de slag zijn gegaan.
-
 ## Rollen
 | Naam  | Rol |
 | ------------- | ------------- |
