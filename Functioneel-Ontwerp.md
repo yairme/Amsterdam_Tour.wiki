@@ -1,8 +1,17 @@
 ## Game Loop
-De speler start bij het hoofdgebouw van de Gemeente Amsterdam (Zet adres hier) en start de game. Ze zien het main menu en drukken op de start knop. Vervolgens ziet de speler een kaart en belangrijke punten. Bij die belangrijke punten waar vragen worden gesteld over de omgeving, die vragen kunnen: multiple choice, gok en zoek vragen zijn.
+De speler start bij het hoofdgebouw van de Gemeente Amsterdam (Zet adres hier) en start de game. Ze zien het main menu en drukken op de start knop. Vervolgens ziet de speler een kaart en een belangrijke locatie. Als deze locatie is behaald wordt een nieuwe locatie zichtbaar. Bij deze belangrijke locaties worden vragen gesteld over de omgeving, die vragen kunnen: multiple choice, gok en zoek vragen zijn.
 
 Voor het beantwoorden van deze vragen krijg je punten die bij je score wordt toegevoegd. Als je bij alle locaties bent geweest en terug bij het hoofdgebouw van de Gemeente Amsterdam bent krijg je een 'Game Over' scherm met jou score en heb je de mogelijkheid om deze score te kunnen delen op social media.
 
-## Game onderdelen
+## Navigatie van de speler
+Voor de navigatie van de speler krijgt hij/zij een kompas om te helpen met navigeren. Dat kompas wijst naar het eerst volgende punt van de door ons gemaakte route. Bij deze locatie staat een duidelijke naam zodat de speler ook altijd kan rondvragen voor directies richting deze locatie, mochten ze het niet kunnen vinden. Als de locatie bereikt is wordt de volgende locatie zichtbaar en zal het kompas daar naar wijzen.
 
-### Test
+## De locaties
+Als de speler een belangrijke locatie bereikt kunnen ze erop tikken en verschijnt er een vraag. Deze vraag is gebaseerd op de locatie zelf. Deze vragen variëren tussen:
+- Multiple choice (Wat maakt deze begraafplaats uniek? A: Grootste begraafplaats van Nederland B: Grootste Joden begraafplaats van Nederland C: Grootste Christelijke begraafplaats van Nederland D:
+- Gok vragen (Hoeveel Joden zijn begraven op deze begraafplaats?)
+- Zoek vragen (
+
+## 
+
+## 
