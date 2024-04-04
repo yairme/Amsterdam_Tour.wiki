@@ -65,8 +65,8 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 
 
 ## Naming Convention
-_- Voor file namen gebruiken wij Engels_
-_- Alle files zijn PascalCase_
+- _Voor file namen gebruiken wij Engels_
+- _Alle files zijn PascalCase_
 
 | Naam  | Prefix |
 | ------------- | ------------- |
