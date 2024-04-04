@@ -1,10 +1,10 @@
 ## Unity version
 Version 2024.3.2.8f1
-> _We are familiar with this version from our previous project._
+> _Wij zijn bekend met deze versie van ons vorige project._
 
 ## Platforms
 Android, IOS, Windows
-> _We will be working on it with Windows while the finished product will be on Android and IOS_
+> _Wij werken met Windows tijdens productie en zullen het afgemaakte product op Android en IOS doen_
 
 ## Project packages
 2D, URP
