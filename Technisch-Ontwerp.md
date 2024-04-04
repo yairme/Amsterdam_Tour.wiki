@@ -1,7 +1,7 @@
 Hier komt een beschrijving van ons Technische Ontwerp
 
-# 1. Navigatie / GPS
+## 1. Navigatie / GPS
 
-# 2. Data storage
+## 2. Data storage
 
-# 3. Android/IOS support
+## 3. Android/IOS support
