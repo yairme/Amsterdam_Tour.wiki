@@ -58,12 +58,11 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 
 | Tools  | Waarom wij ze gebruiken |
 | ------------- | ------------- |
-| Unity  | Onze engine of choice omdat iedereen er eerder mee heeft gewerkt en wij weten dat onze visie mogelijk is in deze engine  |
 | ProCreate  | Werkt met Adobe Programma's en kan gebruikt worden voor IPad   |
 | Illustrator | Met Illustrator kan je gemakkelijk vector art scalen  |
 | Photoshop | 1 van de artists meer bekend is met dit programma |
 | Trello  | Voor het bijhouden van onze sprints en workflow  |
-| Teams  | Voor opslag van art files en bepaalde documentatie  |
+
 
 ## Naming Convention
 _Voor file namen gebruiken wij Engels_
