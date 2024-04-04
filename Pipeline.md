@@ -40,11 +40,6 @@
 
 **WhatsApp:** WhatsApp gebruiken wij om kleine informatie over te krijgen aan elkaar zoals WIP, afwezigheid/te laat komen, tijdstippen en locaties voor het geval dat wij ergens anders bij elkaar komen.
 
-## Taal gebruik
-**Engels:** Commits en file namen
-
-**Nederlands:** Alle documentatie en notities (inclusief de folders waar ze in zitten), presentaties en standaard communicatie
-
 ## Werk methode
 Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee en we gebruiken Trello om dit te handhaven. 
 
@@ -59,6 +54,8 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 | Teams  | Voor opslag van art files en bepaalde documentatie  |
 
 ## Naming Convention
+_Voor file namen gebruiken wij Engels_
+
 ### Artist Naming Convention
 | Naam  | Prefix | Suffix |
 | ------------- | ------------- | ------------ |
