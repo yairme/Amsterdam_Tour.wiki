@@ -71,16 +71,16 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 ### Artist Naming Convention
 | Naam  | Prefix | Suffix |
 | ------------- | ------------- | ------------ |
-| UI            | UI_           |      X       |
-| Achtergrond   | BG_           |      X       |
-| Location Pictures   | LP_           |      X       |
+| UI            | UI_           |             |
+| Achtergrond   | BG_           |             |
+| Location Pictures   | LP_           |             |
 
 ### Developer Naming Convention
 | Naam  | Prefix | Suffix |
 | ------------- | ------------- | ------------ |
-| Prefab            | PRE_           |      X       |
-| Scripts            | S_           |      X       |
-| Scriptable Objects            | SO_           |      X       |
-| Scriptable Scripts            | SS_           |      X       |
-| Shadergraph            | SG_           |      X       |
-| VFX Graph            | VFX_           |      X       |
+| Prefab            | PRE_           |             |
+| Scripts            | S_           |             |
+| Scriptable Objects            | SO_           |             |
+| Scriptable Scripts            | SS_           |             |
+| Shadergraph            | SG_           |             |
+| VFX Graph            | VFX_           |             |
