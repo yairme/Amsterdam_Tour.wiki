@@ -1,8 +1,12 @@
 # Overview
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+*** [Home][Home]**
+*** [Pipeline][Pipe]**
+*** [Code Convention][CodeCon]**
+*** [Technisch Ontwerp][TechOnt]**
+*** [Versiebeheer Conventie][VerBeh]**
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[Home]: https://github.com/yairme/Amsterdam_Tour/wiki
+[Pipe]: https://github.com/yairme/Amsterdam_Tour/wiki/Pipeline
+[CodeCon]: https://github.com/yairme/Amsterdam_Tour/wiki/Code-Convention
+[TechOnt]: https://github.com/yairme/Amsterdam_Tour/wiki/Technisch-Ontwerp
+[VerBeh]: https://github.com/yairme/Amsterdam_Tour/wiki/Versiebeheer-conventies
