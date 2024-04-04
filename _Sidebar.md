@@ -1,9 +1,9 @@
 # Overview
-## * [Home][Home]
-## * [Pipeline][Pipe]
-## * [Code Convention][CodeCon]
-## * [Technisch Ontwerp][TechOnt]
-## * [Versiebeheer Conventie][VerBeh]
+### * [Home][Home]
+### * [Pipeline][Pipe]
+### * [Code Convention][CodeCon]
+### * [Technisch Ontwerp][TechOnt]
+### * [Versiebeheer Conventie][VerBeh]
 
 [Home]: https://github.com/yairme/Amsterdam_Tour/wiki
 [Pipe]: https://github.com/yairme/Amsterdam_Tour/wiki/Pipeline
