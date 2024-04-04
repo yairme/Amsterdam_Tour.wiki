@@ -13,6 +13,7 @@ _(Wat maakt deze begraafplaats uniek? A: Grootste begraafplaats van Nederland B:
 - Gok vragen (Hoeveel Joden zijn begraven op deze begraafplaats?)
 - Zoek vragen (Zoek de ratten op het Sumatra plantsoen)
 
+Voor het correct beantwoorden van deze vragen krijg je punten die toegevoegd worden aan je score
 ## 
 
 ## 
