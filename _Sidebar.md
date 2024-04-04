@@ -7,6 +7,6 @@
 
 [Home]: https://github.com/yairme/Amsterdam_Tour/wiki
 [Pipe]: https://github.com/yairme/Amsterdam_Tour/wiki/Pipeline
-[CodeCon]: https://github.com/yairme/Amsterdam_Tour/wiki/Code-Convention
+[CodeCon]: https://github.com/yairme/Amsterdam_Tour/wiki/Code-Conventie
 [TechOnt]: https://github.com/yairme/Amsterdam_Tour/wiki/Technisch-Ontwerp
-[VerBeh]: https://github.com/yairme/Amsterdam_Tour/wiki/Versiebeheer-conventies
+[VerBeh]: https://github.com/yairme/Amsterdam_Tour/wiki/Versiebeheer-Conventie
