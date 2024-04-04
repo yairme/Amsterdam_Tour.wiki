@@ -13,15 +13,8 @@
 - Sprint reviews
 - Sprint retrospectives
 - Notulen daily SCRUM (Stand ups en downs)
-- Art
 - Presentaties
 - Notities
-- Usertest videos
-- Notulen sprintplanning
-- Notulen sprint refinement
-- Notulen sprint review
-- Notulen sprint retrospective
-
 
 **GitHub:**
 - Product
@@ -33,6 +26,12 @@
 - Naming conventie
 - Functioneel ontwerp
 - Technisch ontwerp
+- Art
+- Usertest videos
+- Notulen sprintplanning
+- Notulen sprint refinement
+- Notulen sprint review
+- Notulen sprint retrospective
 
 **Trello:**
 - Product backlog
