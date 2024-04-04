@@ -1,7 +1,7 @@
 # Overview
 ### * [Home][Home]
 ### * [Pipeline][Pipe]
-### * [Code Convention][CodeCon]
+### * [Code Conventie][CodeCon]
 ### * [Technisch Ontwerp][TechOnt]
 ### * [Versiebeheer Conventie][VerBeh]
 
