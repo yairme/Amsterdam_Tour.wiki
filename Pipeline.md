@@ -45,15 +45,15 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 
 ## Versiebeheer conventie
 **Unity version**
--Versie 2024.3.2.8f1
+- Versie 2024.3.2.8f1
 > _Wij zijn bekend met deze versie van ons vorige project._
 
 **Platforms**
--Android, IOS, Windows
+- Android, IOS, Windows
 > _Wij werken met Windows tijdens productie en zullen het afgemaakte product op Android en IOS doen_
 
 **Project packages**
--2D, URP
+- 2D, URP
 > _Onze game zal een 2D phone game worden en we willen gebruik kunnen maken van VFX en Shaders._
 
 | Tools  | Waarom wij ze gebruiken |
