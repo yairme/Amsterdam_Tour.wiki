@@ -77,3 +77,5 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 | UI            | UI_           |
 | Achtergrond   | BG_           |
 | Location Pictures   | LP_           |
+
+## Styleguide
