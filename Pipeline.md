@@ -2,16 +2,11 @@
 | Naam  | Rol |
 | ------------- | ------------- |
 | George  | Technical Artist / Notulist / Developer  |
-| Indy    | Artist / Scrum Master / Product Owner  |
+| Indy    | Artist / Product Owner  |
 | Leandra    | Lead Artist |
 | Stefan     | Lead Developer |
 | Solane     | Game Artist |
 | Yair       | Developer / Scrum Master |
-
-_*Indy en Yair wisselen om de week van Scrum Master rol_
-
-## Werk methode
-Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee en we gebruiken Trello om dit te handhaven. 
 
 ## File opslag
 **Teams:**
@@ -53,6 +48,9 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 **Engels:** Commits en file namen
 
 **Nederlands:** Alle documentatie en notities (inclusief de folders waar ze in zitten), presentaties en standaard communicatie
+
+## Werk methode
+Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee en we gebruiken Trello om dit te handhaven. 
 
 ## Tools
 | Tools  | Waarom wij ze gebruiken |
