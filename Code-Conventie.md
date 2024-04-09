@@ -63,10 +63,8 @@ public vector3 ZoomModifier(vector3 _vector, int _x = 0, int _y = 0 , int _z = 0
 
   return _vector;
 {
-## Headers
-
-
 ```
+## Headers
 ## Comments
 Comments voor onduidelijke code.
 
