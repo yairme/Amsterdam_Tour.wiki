@@ -63,6 +63,8 @@ public vector3 ZoomModifier(vector3 _vector, int _x = 0, int _y = 0 , int _z = 0
 
   return _vector;
 {
+## Headers
+
 
 ```
 ## Comments
@@ -105,3 +107,5 @@ private void FunctionReturn() { print("Hello World"); }
 
 ## Afkortingen
 Er word gebruik gemaakt van algemene afkortingen die onderling bekend zijn.
+
+
