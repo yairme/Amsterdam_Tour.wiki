@@ -5,7 +5,7 @@ Hoe we onze variabelen schrijven: Private variable PasCal, local variable met _P
 
 Rangorde variabellen: serialize, protected, private, public, objects, Int, long, float, string, bool.
 
-```ruby
+```csharp
 [SerializeField] protected int Int;
 [SerializeField] private long Long;
 [SerializeField] private float Float;
@@ -27,7 +27,7 @@ private void Function(int _Int)
 ## Waarden
 Variable krijgen geen waardes in de code zelf.
 
-```ruby
+```csharp
 [SerializeField] private int _int;
 [SerializeField] private int _int = 1; // Dit kan maar met een rede.
 [SerializeField] private int _int = 69; // Niet dit.
@@ -37,7 +37,7 @@ Variable krijgen geen waardes in de code zelf.
 Namen moeten zichzelf uitleggen anders een summary om het uit te leggen.
 
 Simple naam:
-```ruby
+```csharp
 public void CameraZoom()
 {
    if (zoom == true) { cameraZoom++; }
@@ -46,7 +46,7 @@ public void CameraZoom()
 ```
 
 Ingewikkelde naam:
-```ruby
+```csharp
 /// <summary>
 /// Deze functie voegt twee ints toe aan een vector3.
 /// _x is de x-vector van de vector3.
@@ -68,7 +68,7 @@ public vector3 ZoomModifier(vector3 _vector, int _x = 0, int _y = 0 , int _z = 0
 ## Comments
 Comments voor onduidelijke code.
 
-```ruby
+```csharp
 for ( var i = 0; i < 10; i++; )
 {
     score -= 10; // Je verliest elke seconde gedurende 10 seconden 10 punten.
@@ -79,7 +79,7 @@ for ( var i = 0; i < 10; i++; )
 Functions haken {} worden onder de destbetreffende code geopent/soten. Tenzij het getters, setters of 1 lijn code is. Dan komen de haken {} achter de functie.
 
 Functions: 
-```ruby
+```csharp
 public void Example()
 {
      if (example = true) { print("True"); }
@@ -92,14 +92,14 @@ public void Example()
 ```
 
 Getter Setter: 
-```ruby
+```csharp
 private string _example;
 
 public string Example { get => _example; set => _example = value; }
 ```
 
 Single line Functions:
-```ruby
+```csharp
 private void FunctionReturn() { print("Hello World"); }
 ```
 
