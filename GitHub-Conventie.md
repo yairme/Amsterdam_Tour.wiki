@@ -1,15 +1,3 @@
-## Unity version
-Versie 2024.3.2.8f1
-> _Wij zijn bekend met deze versie van ons vorige project._
-
-## Platforms
-Android, IOS, Windows
-> _Wij werken met Windows tijdens productie en zullen het afgemaakte product op Android en IOS doen_
-
-## Project packages
-2D, URP
-> _Onze game zal een 2D phone game worden en we willen gebruik kunnen maken van VFX en Shaders._
-
 ## GitHub Rules
 Pull Request (1 persoon)
 > _Pull requests worden gedaan door de Lead Dev (en de Lead Dev wordt nagekeken door een andere Developer)_
