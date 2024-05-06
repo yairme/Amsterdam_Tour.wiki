@@ -79,6 +79,8 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 | Location Pictures   | LP_           |
 
 ## Styleguide
+![Boards_Styleguide](https://github.com/yairme/Amsterdam_Tour/assets/70896922/f7158e05-4e45-406b-8f6b-edac95642f58)
+
 
 ## File Overdracht
 
