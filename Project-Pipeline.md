@@ -1,12 +1,12 @@
 ## Rollen
 | Naam  | Rol |
 | ------------- | ------------- |
-| George  | Technical Artist / Notulist / Developer  |
+| George  | Technical Artist / Notulist / Developer / Scrum Master |
 | Indy    | Artist / Product Owner  |
 | Leandra    | Lead Artist |
 | Stefan     | Lead Developer |
 | Solane     | Game Artist |
-| Yair       | Developer / Scrum Master |
+| Yair       | Developer |
 
 ## File opslag & Communicatie methode
 **Teams:**
