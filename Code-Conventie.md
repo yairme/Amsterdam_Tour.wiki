@@ -65,6 +65,31 @@ public vector3 ZoomModifier(vector3 _vector, int _x = 0, int _y = 0 , int _z = 0
 {
 ```
 ## Headers
+Om een header te gebruiken, heb je variabelen nodig die met elkaar kunnen worden gemengd en deze zullen allemaal in de inspecteur worden gebruikt. Je groepeert de variabelen met de header, dat is wanneer de header worden gebruikt.
+
+Elke header reset de variabelenregels, maar ze worden nog steeds gevolgd. Het enige verschil is dat niet-Serializable variabelen onderaan wordt ingesteld na alle headers en Serializable variabelen.
+
+```csharp
+["Header 1"]
+[SerializeField] protected int Int;
+[SerializeField] private long Long;
+[SerializeField] private float Float;
+[SerializeField] public int intInt;
+[SerializeField] public bool boolBool;
+
+["Header 2"]
+[SerializeField] protected int Int;
+[SerializeField] private long Long;
+[SerializeField] private float Float;
+[SerializeField] public int intInt;
+[SerializeField] public bool boolBool;
+
+protected int Int;
+private long Long;
+
+```
+
+
 ## Comments
 Comments voor onduidelijke code.
 
