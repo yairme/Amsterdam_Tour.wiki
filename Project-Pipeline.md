@@ -1,7 +1,7 @@
 ## Rollen
 | Naam  | Rol |
 | ------------- | ------------- |
-| George  | Technical Artist / Notulist / Developer / Scrum Master |
+| George  | Developer / Notulist / Scrum Master / Technical Artist |
 | Indy    | Artist / Product Owner  |
 | Leandra    | Lead Artist |
 | Stefan     | Lead Developer |
