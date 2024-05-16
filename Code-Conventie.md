@@ -1,9 +1,9 @@
 ## Variabelen
 Alle variabelen zijn private, als het aangepast moet worden buiten het script word [SerializeField] gebruikt. 
 
-Hoe we onze variabelen schrijven: Private variable PasCal, local variable met _PasCal, public/actions camelCase.
+Hoe we onze variabelen schrijven: Private variabel met PasCal, local variabelen met _PasCal, public/actions camelCase.
 
-Rangorde variabellen: serialize, protected, private, public, objects, Int, long, float, string, bool.
+Rangorde variabelen: serialize, protected, private, public, objects, Int, long, float, string, bool.
 
 ```csharp
 [SerializeField] protected int Int;
@@ -25,7 +25,7 @@ private void Function(int _Int)
 ```
 
 ## Waarden
-Variable krijgen geen waardes in de code zelf.
+Variabelen krijgen geen waardes in de code zelf.
 
 ```csharp
 [SerializeField] private int _int;
@@ -67,7 +67,7 @@ public vector3 ZoomModifier(vector3 _vector, int _x = 0, int _y = 0 , int _z = 0
 ## Headers
 Om een header te gebruiken, heb je variabelen nodig die met elkaar kunnen worden gemengd en deze zullen allemaal in de inspecteur worden gebruikt. Je groepeert de variabelen met de header, dat is wanneer de header worden gebruikt.
 
-Elke header reset de variabelenregels, maar ze worden nog steeds gevolgd. Het enige verschil is dat niet-Serializable variabelen onderaan wordt ingesteld na alle headers en Serializable variabelen.
+Elke header reset de variabelenregels, maar ze worden nog steeds gevolgd. Het enige verschil is dat niet-Serializable variabelen onderaan wordt ingesteld na alle headers en serializable variabelen.
 
 ```csharp
 ["Header 1"]
@@ -101,7 +101,7 @@ for ( var i = 0; i < 10; i++; )
 ```
 
 ## Haken
-Functions haken {} worden onder de destbetreffende code geopent/soten. Tenzij het getters, setters of 1 lijn code is. Dan komen de haken {} achter de functie.
+Functions haken {} worden onder de desbetreffende code geopend/gesloten. Tenzij het getters, setters of 1 lijn code is. Dan komen de haken {} achter de functie.
 
 Functions: 
 ```csharp
@@ -129,6 +129,6 @@ private void FunctionReturn() { print("Hello World"); }
 ```
 
 ## Afkortingen
-Er word gebruik gemaakt van algemene afkortingen die onderling bekend zijn.
+Er wordt gebruik gemaakt van algemene afkortingen die onderling bekend zijn.
 
 
