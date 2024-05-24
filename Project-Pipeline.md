@@ -61,7 +61,7 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 | ProCreate  | Werkt met Adobe Programma's en kan gebruikt worden voor IPad   |
 | Illustrator | Met Illustrator kan je gemakkelijk vector art scalen  |
 | Photoshop | 1 van de artists meer bekend is met dit programma |
-| [Trello](https://github.com/yairme/Amsterdam_Tour.wiki.git)  | Voor het bijhouden van onze sprints en workflow  |
+| [Trello](https://trello.com/b/9eHZdRMA)  | Voor het bijhouden van onze sprints en workflow  |
 
 
 ## Naming Convention
