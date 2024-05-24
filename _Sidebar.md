@@ -1,5 +1,4 @@
 # Overview
-### - [Home][Home]
 ### - [Pipeline][Pipe]
 ### - [Functioneel Ontwerp][FunOnt]
 ### - [Technisch Ontwerp][TechOnt]
