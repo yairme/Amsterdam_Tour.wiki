@@ -83,5 +83,3 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 
 
 ## File Overdracht
-
-## Code Conventie
