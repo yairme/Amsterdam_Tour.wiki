@@ -83,3 +83,4 @@ Onze groep werkt Agile met Scrum methode. Hier is iedereen het meest bekend mee 
 
 
 ## File Overdracht
+Van de gebruikte programma's (illustrator, Photoshop, Word, Powerpoint, After Effects, Procreate) worden de bestanden overgezet naar png, jpeg, pdf of fector art. Daarna kan het in de juiste map gezet worden in github en teams met de goeie bestandnaam.
